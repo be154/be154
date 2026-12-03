@@ -10,12 +10,6 @@
   <a href="https://github.com/be154">
     <img src="https://img.shields.io/badge/GitHub-be154-0F172A?style=for-the-badge&logo=github&logoColor=FBBF24" />
   </a>
-  <a href="https://discord.com">
-    <img src="https://img.shields.io/badge/Discord-@Mebius-0F172A?style=for-the-badge&logo=discord&logoColor=FBBF24" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Contact-Email-0F172A?style=for-the-badge&logo=gmail&logoColor=FBBF24" />
-  </a>
 </p>
 
 ---
