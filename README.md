@@ -41,11 +41,6 @@ Hi, I'm **Belenus**, a **Front-end Developer & UI/UX Designer** who cares deeply
 ### 📈 GitHub Activity
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=be154&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FBBF24&icon_color=FBBF24&text_color=E2E8F0&count_private=true" alt="be154's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=be154&layout=compact&hide_border=true&bg_color=0D1117&title_color=FBBF24&text_color=E2E8F0" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=be154&hide_border=true&background=0D1117&ring=FBBF24&fire=FBBF24&currStreakLabel=FBBF24&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
 </p>
 
