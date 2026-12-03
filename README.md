@@ -25,21 +25,8 @@
 Hi, I'm **Belenus**, a **Front-end Developer & UI/UX Designer** who cares deeply about visual clarity, interaction details, and practical automation.
 
 - 🎨 **Design to Code**: Bridging **Figma / Blender** prototypes into production **Vue / Nuxt** and **React / Next.js** apps.
-- 📊 **Game Tooling & Infographics**: Building data-driven game guides, automated infographic generators, and video pipelines (e.g., *Duet Night Abyss* / GurYu).
-- ⚡ **Desktop & Workflow Tweaks**: Customizing Windows UX (Windhawk), writing **AutoHotkey v2** macros, and automating repetitive workflows.
+- 📊 **Game Tooling & Infographics**: Building data-driven game guides, automated infographic generators, and video pipelines.
 - 🎯 **Current Focus**: Modern front-end architecture, clean design systems, and automated content pipelines.
-
----
-
-### 🧩 Featured Work
-
-| Project / Area | What It Does | Stack |
-| :--- | :--- | :--- |
-| **Game Data & Infographic Suite** | Automated Lua parsing and high-res bilingual guide/chart generation | `Python` `HTML/CSS` `Playwright` |
-| **Stream Overlay & Video Pipeline** | 4K industrial HUD overlays and TTS-driven video assembly | `Python` `FFmpeg` `UI Design` |
-| **Web Apps & UI Experiments** | Responsive front-end interfaces and component systems | `Vue` `Nuxt` `React` `Tailwind` |
-
-> *Tip: Replace the table links above with your pinned GitHub repos once public.*
 
 ---
 
