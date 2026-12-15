@@ -1,27 +1,41 @@
-<h1><img src="./dusk.svg" width="100%" alt="Belenus" /></h1>
+<p align="center">
+  <picture>
+    <source media="(max-width: 740px)" srcset="./assets/cover-small.png" />
+    <img src="./assets/cover.png" width="100%" alt="Belenus (be154) · Front-end development and UI design." />
+  </picture><br />
+  <picture>
+    <source media="(max-width: 740px)" srcset="./assets/intro-small.png" />
+    <img src="./assets/intro.png" width="100%" alt="I'm Belenus, a front-end developer and UI designer. I build tools for the games I play, from mission alerts to interactive guides." />
+  </picture><br />
+  <a href="https://github.com/be154/Lunoloft-Bot"><picture>
+    <source media="(max-width: 740px)" srcset="./assets/lunoloft-small.png" />
+    <img src="./assets/lunoloft.png" width="100%" alt="Lunoloft on GitHub. My Discord bot edits one message every hour with the latest Duet Night Abyss missions. Eight languages and 800+ subscriptions." />
+  </picture></a><br />
+  <a href="https://wfpedia.com/"><picture>
+    <source media="(max-width: 740px)" srcset="./assets/wfpedia-small.png" />
+    <img src="./assets/wfpedia.png" width="100%" alt="WFPedia. Shareable Warframe builds and role guides with 100,000+ users and 770,000+ page views." />
+  </picture></a><br />
+  <picture>
+    <source media="(max-width: 740px)" srcset="./assets/tools-small.png" />
+    <img src="./assets/tools.png" width="100%" alt="I use TypeScript, Vue, Nuxt, React, Next.js, Node.js, Python, Supabase, Figma, Blender, Photoshop and Illustrator." />
+  </picture>
+</p>
 
-**I build tools for the games I play and the communities I run.**
+<details>
+<summary>Project notes &amp; links</summary>
 
-I'm a front-end developer and UI designer. I run four Warframe Discord servers with a combined membership of **85,000+**. Two of my favorite projects started with questions I kept seeing in chat.
+I'm **Belenus**, a front-end developer and UI designer. I build tools for the games I play.
 
-## [Lunoloft Bot](https://github.com/be154/Lunoloft-Bot) · Duet Night Abyss
+### [Lunoloft Bot](https://github.com/be154/Lunoloft-Bot)
 
-*“Is the mission I want up yet?”*
+The first version posted a new list of Duet Night Abyss missions every hour. Players who saved a link would come back to an expired list. Now the bot edits a single message, so last week's bookmark still works.
 
-My bot used to post a fresh mission list every hour, so bookmarks went stale. Now it edits one Discord message in place. A link you saved last week still shows this hour's missions. You can also get a DM when the mission you want appears in your region.
+Players can also get a DM when a mission they want appears in their region. I built the bot with Node.js, discord.js and Supabase. It supports **8 languages** and has **800+ subscriptions** across server boards and DMs.
 
-**8 languages** · **800+ subscriptions** across server boards and DMs
+### [WFPedia](https://wfpedia.com/)
 
-## [WFPedia](https://wfpedia.com/) · Warframe
+I built WFPedia to make Warframe builds easier to find. I split the [Endo guide](https://wfpedia.com/posts/endo/basics) by role so players can jump straight to the [Khora builds](https://wfpedia.com/posts/endo/khora-build) and check which mods they can swap.
 
-*“Can I still join if I'm missing a mod?”*
+I also automated screenshot cropping and layout so I could update one mod without redoing the whole graphic. WFPedia has reached **100,000+ users** and **770,000+ page views**.
 
-I turned Discord tips and shared docs into a searchable guide library. I split our [Endo guide](https://wfpedia.com/posts/endo/basics) by role so a squadmate can link you straight to the [Khora builds](https://wfpedia.com/posts/endo/khora-build). I also automated screenshot cropping and layout so I can swap one mod without rebuilding the whole graphic by hand.
-
-**100,000+ users** · **770,000+ page views**
-
-## Tools I use
-
-**Web** · TypeScript, Vue, Nuxt, React, Next.js, Three.js  
-**Bots & automation** · Node.js, discord.js, Supabase, Python  
-**Design** · Figma, Blender, Photoshop, Illustrator
+</details>
