@@ -1,4 +1,4 @@
-# Hi, I'm Belenus.
+<h1><img src="./dusk.svg" width="100%" alt="Belenus" /></h1>
 
 **I build tools for the games I play and the communities I run.**
 
