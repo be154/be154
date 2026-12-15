@@ -1,23 +1,23 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 740px)" srcset="./assets/cover-small.png" />
-    <img src="./assets/cover.png" width="100%" alt="Belenus (be154) · Front-end development and UI design." />
+    <source media="(max-width: 740px)" srcset="./assets/cover-small.svg" />
+    <img src="./assets/cover.svg" width="100%" alt="Belenus (be154) · Front-end development and UI design." />
   </picture><br />
   <picture>
-    <source media="(max-width: 740px)" srcset="./assets/intro-small.png" />
-    <img src="./assets/intro.png" width="100%" alt="I'm Belenus, a front-end developer and UI designer. I build tools for the games I play, from mission alerts to interactive guides." />
+    <source media="(max-width: 740px)" srcset="./assets/intro-small.svg" />
+    <img src="./assets/intro.svg" width="100%" alt="I'm Belenus, a front-end developer and UI designer. I build tools for the games I play, from mission alerts to interactive guides." />
   </picture><br />
   <a href="https://github.com/be154/Lunoloft-Bot"><picture>
-    <source media="(max-width: 740px)" srcset="./assets/lunoloft-small.png" />
-    <img src="./assets/lunoloft.png" width="100%" alt="Lunoloft on GitHub. My Discord bot edits one message every hour with the latest Duet Night Abyss missions. Eight languages and 800+ subscriptions." />
+    <source media="(max-width: 740px)" srcset="./assets/lunoloft-small.svg" />
+    <img src="./assets/lunoloft.svg" width="100%" alt="Lunoloft on GitHub. My Discord bot edits one message every hour with the latest Duet Night Abyss missions. Eight languages and 800+ subscriptions." />
   </picture></a><br />
   <a href="https://wfpedia.com/"><picture>
-    <source media="(max-width: 740px)" srcset="./assets/wfpedia-small.png" />
-    <img src="./assets/wfpedia.png" width="100%" alt="WFPedia. Shareable Warframe builds and role guides with 100,000+ users and 770,000+ page views." />
+    <source media="(max-width: 740px)" srcset="./assets/wfpedia-small.svg" />
+    <img src="./assets/wfpedia.svg" width="100%" alt="WFPedia. Shareable Warframe builds and role guides with 100,000+ users and 770,000+ page views." />
   </picture></a><br />
   <picture>
-    <source media="(max-width: 740px)" srcset="./assets/tools-small.png" />
-    <img src="./assets/tools.png" width="100%" alt="I use TypeScript, Vue, Nuxt, React, Next.js, Node.js, Python, Supabase, Figma, Blender, Photoshop and Illustrator." />
+    <source media="(max-width: 740px)" srcset="./assets/tools-small.svg" />
+    <img src="./assets/tools.svg" width="100%" alt="I use TypeScript, Vue, Nuxt, React, Next.js, Node.js, Python, Supabase, Figma, Blender, Photoshop and Illustrator." />
   </picture>
 </p>
 
