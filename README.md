@@ -1,49 +1,27 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f172a&height=190&section=header&text=Belenus&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=Front-end%20Developer%20%E2%80%A2%20UI%2FUX%20Designer%20%E2%80%A2%20Tool%20Builder&descSize=16&descAlignY=62&descColor=FBBF24&animation=fadeIn" width="100%" />
-</div>
+# Hi, I'm Belenus.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Crafting+clean+interfaces+with+Vue%2C+Nuxt+%26+React;Designing+visual+systems+in+Figma%2C+Blender+%26+Adobe+Suite;Building+game+data+pipelines+%26+Windows+automation+tools" alt="Typing SVG" />
-</p>
+**I build tools for the games I play and the communities I run.**
 
-<p align="center">
-  <a href="https://github.com/be154">
-    <img src="https://img.shields.io/badge/GitHub-be154-0F172A?style=for-the-badge&logo=github&logoColor=FBBF24" />
-  </a>
-</p>
+I'm a front-end developer and UI designer. I run four Warframe Discord servers with a combined membership of **85,000+**. Two of my favorite projects started with questions I kept seeing in chat.
 
----
+## [Lunoloft Bot](https://github.com/be154/Lunoloft-Bot) · Duet Night Abyss
 
-### 👋 About Me
+*“Is the mission I want up yet?”*
 
-Hi, I'm **Belenus**, a **Front-end Developer & UI/UX Designer** who cares deeply about visual clarity, interaction details, and practical automation.
+My bot used to post a fresh mission list every hour, so bookmarks went stale. Now it edits one Discord message in place. A link you saved last week still shows this hour's missions. You can also get a DM when the mission you want appears in your region.
 
-- 🎨 **Design to Code**: Bridging **Figma / Blender** prototypes into production **Vue / Nuxt** and **React / Next.js** apps.
-- 📊 **Game Tooling & Infographics**: Building data-driven game guides, automated infographic generators, and video pipelines.
-- 🎯 **Current Focus**: Modern front-end architecture, clean design systems, and automated content pipelines.
+**8 languages** · **800+ subscriptions** across server boards and DMs
 
----
+## [WFPedia](https://wfpedia.com/) · Warframe
 
-### 🛠 Tech Stack & Design Suite
+*“Can I still join if I'm missing a mod?”*
 
-<p align="center">
-  <b>Frontend & Frameworks</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,vue,vite,nuxtjs,react,nextjs&theme=dark" alt="Frontend Stack" />
-</p>
+I turned Discord tips and shared docs into a searchable guide library. I split our [Endo guide](https://wfpedia.com/posts/endo/basics) by role so a squadmate can link you straight to the [Khora builds](https://wfpedia.com/posts/endo/khora-build). I also automated screenshot cropping and layout so I can swap one mod without rebuilding the whole graphic by hand.
 
-<p align="center">
-  <b>Backend, Dev Tools & Creative Suite</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,git,mongodb,firebase,supabase,figma,blender,ai,xd,ps,pr&theme=dark" alt="Design and Tools" />
-</p>
+**100,000+ users** · **770,000+ page views**
 
----
+## Tools I use
 
-### 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=be154&hide_border=true&background=0D1117&ring=FBBF24&fire=FBBF24&currStreakLabel=FBBF24&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
-</div>
+**Web** · TypeScript, Vue, Nuxt, React, Next.js, Three.js  
+**Bots & automation** · Node.js, discord.js, Supabase, Python  
+**Design** · Figma, Blender, Photoshop, Illustrator
